@@ -1,0 +1,379 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family: 'Georgia', serif;
+  background:#f7ece0;
+  color:#2d2d2d;
+  overflow-x:hidden;
+  
+}
+
+/* Buttons */
+button{
+  cursor:pointer;
+  border:none;
+}
+
+/* Language */
+.language-switcher{
+  position:fixed;
+  top:20px;
+  right:20px;
+  z-index:1000;
+  display:flex;
+  gap:10px;
+}
+
+.lang-btn{
+  padding:10px 14px;
+  border-radius:12px;
+  background:#ffffff;
+  box-shadow:0 5px 15px rgba(0,0,0,0.08);
+  font-weight:600;
+}
+
+.lang-btn.active{
+  background:#d4af37;
+  color:#fff;
+}
+
+/* Music */
+.music-btn{
+  position:fixed;
+  top:20px;
+  left:20px;
+  z-index:1000;
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  background:#fff;
+  font-size:24px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* Intro */
+.intro{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.envelope{
+  width:360px;
+  max-width:100%;
+  background:#fff;
+  border-radius:22px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.08);
+  overflow:hidden;
+}
+
+.envelope-top{
+  background:#d4af37;
+  color:#fff;
+  text-align:center;
+  padding:35px 20px;
+}
+
+.envelope-top h3{
+  font-size:34px;
+  margin-bottom:10px;
+}
+
+.envelope-top p{
+  font-size:20px;
+  margin-bottom:8px;
+}
+
+.envelope-top span{
+  font-style:italic;
+}
+
+.envelope-body{
+  padding:35px 25px;
+  text-align:center;
+}
+
+.envelope-body p{
+  margin-bottom:12px;
+  font-style:italic;
+}
+
+.envelope-body h2{
+  font-size:32px;
+  line-height:1.4;
+  margin-bottom:25px;
+}
+
+#openBtn{
+  padding:14px 35px;
+  background:#d4af37;
+  color:#fff;
+  border-radius:12px;
+  font-size:16px;
+  font-weight:700;
+}
+
+/* Main hidden */
+.invitation{
+  display:none;
+}
+
+/* Hero */
+.hero{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:30px 20px;
+}
+
+.hero-box{
+  text-align:center;
+}
+
+.hero-box h1{
+  font-size:60px;
+  color:#b88a15;
+  line-height:1.1;
+}
+
+.hero-box span{
+  display:block;
+  margin:15px 0;
+  font-size:26px;
+}
+
+.scroll-text{
+  margin-top:35px;
+  color:#888;
+  font-size:15px;
+}
+
+/* Letter */
+.letter{
+  max-width:750px;
+  margin:auto;
+  padding:70px 25px;
+  text-align:center;
+}
+
+.letter h2{
+  font-size:38px;
+  margin-bottom:30px;
+  color:#b88a15;
+}
+
+.letter p{
+  font-size:20px;
+  line-height:1.9;
+  margin-bottom:20px;
+}
+
+.letter strong{
+  display:block;
+  margin-top:15px;
+  font-size:22px;
+}
+
+/* Calendar */
+.calendar-section{
+  padding:60px 20px;
+  text-align:center;
+}
+
+.calendar-section h2{
+  font-size:36px;
+  color:#b88a15;
+  margin-bottom:25px;
+}
+
+.calendar{
+  max-width:420px;
+  margin:auto;
+  background:#fff;
+  border-radius:20px;
+  padding:25px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.07);
+}
+
+.month{
+  font-size:24px;
+  margin-bottom:20px;
+}
+
+.days-name,
+.days-grid{
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:12px;
+}
+
+.days-name span{
+  font-weight:700;
+  color:#777;
+}
+
+.days-grid span{
+  padding:10px;
+  border-radius:12px;
+  background:#f5f5f5;
+}
+
+.active-day{
+  background:#f7f7f7 !important;
+  color:#fff;
+  font-weight:bold;
+}
+
+/* Location */
+.location{
+  padding:70px 20px;
+  text-align:center;
+}
+
+.location h2{
+  font-size:38px;
+  color:#b88a15;
+  margin-bottom:20px;
+}
+
+.location h3{
+  font-size:28px;
+  margin-bottom:15px;
+}
+
+.location p{
+  font-size:19px;
+  margin-bottom:10px;
+}
+
+.map-buttons{
+  margin-top:25px;
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.map-buttons a{
+  padding:14px 24px;
+  background:#d4af37;
+  color:#fff;
+  text-decoration:none;
+  border-radius:12px;
+  font-weight:600;
+}
+
+/* Countdown */
+.countdown-section{
+  padding:70px 20px;
+  text-align:center;
+}
+
+.countdown-section h2{
+  font-size:36px;
+  color:#b88a15;
+  margin-bottom:30px;
+}
+
+.countdown{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.box{
+  width:110px;
+  padding:22px 15px;
+  border-radius:18px;
+  background:#fff;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.box span{
+  display:block;
+  font-size:34px;
+  font-weight:bold;
+  margin-bottom:8px;
+}
+
+.box small{
+  color:#666;
+  font-size:15px;
+}
+
+/* Footer */
+footer{
+  padding:35px 20px;
+  text-align:center;
+  font-size:18px;
+}
+
+footer a{
+  color:#b88a15;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+.hero-box h1{
+  font-size:42px;
+}
+
+.letter h2,
+.location h2,
+.calendar-section h2,
+.countdown-section h2{
+  font-size:28px;
+}
+
+.letter p{
+  font-size:18px;
+}
+
+.box{
+  width:45%;
+}
+
+.envelope-body h2{
+  font-size:24px;
+}
+
+}
+.active-day {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: white; /* Raqam rangini oq qilamiz, chunki yurakcha to'q bo'ladi */
+    z-index: 1;
+}
+
+.active-day::before {
+    content: '❤️'; /* Yurakcha emojisi */
+    position: absolute;
+    font-size: 35px; /* Yurakcha hajmi */
+    z-index: -1; /* Raqam yurakchaning ustida ko'rinishi uchun */
+    
+    /* Agar emoji emas, aynan sizning tilla rangizdagi shakl kerak bo'lsa: */
+    /* content: '';
+    width: 40px;
+    height: 40px;
+    background-color: #d4af37; 
+    clip-path: path('M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z');
+    */
+}
+
